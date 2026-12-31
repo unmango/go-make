@@ -73,6 +73,7 @@
           };
 
           goMake = buildGoApplication {
+            enableParallelBuilding = true;
             pname = "go-make";
             version = "0.8.0";
             src = ./.;
